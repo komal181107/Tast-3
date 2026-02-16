@@ -1,0 +1,94 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6ff;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 700px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.15);
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+.form-box {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.form-box input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+.form-box button {
+  padding: 10px 15px;
+  border: none;
+  background: #4b7bec;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.form-box button:hover {
+  background: #3867d6;
+}
+
+.book-list {
+  margin-top: 15px;
+}
+
+.book {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.book strong {
+  color: #2c3e50;
+}
+
+.btns button {
+  margin-left: 8px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.update-btn {
+  background: #20bf6b;
+  color: white;
+}
+
+.delete-btn {
+  background: #eb3b5a;
+  color: white;
+}
+
+.update-btn:hover {
+  background: #0fb95c;
+}
+
+.delete-btn:hover {
+  background: #d63031;
+}
